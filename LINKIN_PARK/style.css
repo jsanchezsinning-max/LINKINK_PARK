@@ -1,0 +1,447 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+}
+
+header{
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 130px;
+    width: 100%;
+    position: relative;
+    z-index: 100;
+    position: sticky;
+    top: 0;
+}
+
+/*Configuracion y parametros para el logo*/
+.header .logo img{
+    height: 110px;
+    width: 120px;
+    margin-left: 100px;
+    margin-right: 90px;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.header .logo img:hover{
+    transform: scale(1.2);
+}
+
+/*configuracion para los links*/
+.header .nav-links li{
+    display: inline-block;
+    position: relative;
+    padding: 0 40px;
+    transition: all 0.5s;
+}
+
+.header .nav-links li:hover{
+    transform: scale(1.2);
+}
+
+.header .nav-links a{
+    font-size: 20px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.header .nav-links li a:hover{
+    color: #eb1f28;
+}
+
+/*configuracion para el boton contacto*/
+.header .btn button{
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 20px;
+    width: 200PX;
+    margin-right: 100px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.header .btn button:hover{
+    transform: scale(1.2);
+    color: #ffffff;
+    background-color: #eb1f28;
+}
+
+.hero {
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+/*SECCION PARA EL FONDO Y TITULO*/
+div.fondo {
+        display: flex;
+    text-align: center;
+    justify-content: center;
+    background-image: url(img/fondo2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin-bottom: 2rem;
+}
+
+.title {
+    margin-top: 400px;
+    color: #eb1f28;
+    font-size: 5rem;
+    transition: all 0.5s;
+}
+
+.title p {
+    color: #ffffff;
+}
+
+.title:hover{
+    padding-bottom: 50px;
+    transform: scale(1.1);
+}
+
+.schedule {
+    width: 100%;
+    height: 100%;
+    background-image: url(img/gre.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+/*AQUI EMPIEZA LA SEGUNDA SECCION*/
+/* esta clase abarca la segunda seccion que es de horarios, pero por ahora la dejare comentada*/
+.schedule {
+    width: 100%;
+    margin-top: 100px;
+}
+
+.title-schedule {
+    text-align: center;
+    color: #ffffff;
+    font-size: 7rem;
+    margin-bottom: 40px;
+    transition: all 0.5s;
+}
+
+.title-schedule:hover {
+    padding-left: 60px;
+    color: #eb1f28
+}
+
+/*contenedor para los horarios*/
+.box-schedule {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 250px;
+    height: 300px;
+}
+
+/* Caja de la tabla */
+.table-schedule {
+    background: #ffffffe7;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px #00000033;
+    overflow-x: auto;
+}
+
+/* Tabla */
+table {
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+/* Encabezado */
+thead {
+    background: #eb1f28;
+}
+
+th {
+    padding: 15px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+/* Celdas */
+td {
+    padding: 12px;
+    text-align: center;
+    color: #000000;
+    font-size: 20px;
+    border-bottom: 1px solid #7c7c7c;
+}
+
+.btn-schedule{
+    background-color: #eb1f28;
+    color: #ffffff;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    height: 40px;
+    width: 90px;
+    border-radius: 15px;
+    padding: 2px;
+    transition: all 0.5s;
+}
+
+.btn-schedule:hover {
+    transform: scale(1.1);
+}
+
+/* Hover sobre las filas */
+tbody tr:hover {
+    background: #89898693;
+    transform: scale(1.01);
+    transition: 0.3s ease;
+}
+
+/* Primera columna (dates) */
+td:first-child {
+    font-weight: bold;
+    color: #000000;
+}
+
+tr {
+    transition: all 0.3s ease;
+}
+
+/* Section principal */
+.linkinpark-info {
+    margin-top: 0;
+    position: relative;
+    height: 1000px;
+    background: url("img/Linkin-Park.webp") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Overlay oscuro */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); 
+}
+
+.contenido {
+    position: relative;
+    color: white;
+    text-align: center;
+    max-width: 1000px;
+    padding: 20px;
+}
+
+/* Título */
+.contenido h1 {
+    font-size: 8rem;
+    margin-bottom: 10px;
+    transition: all .9s ease;
+}
+
+.contenido h1:hover {
+    transform: scale(1.1);
+    padding-top: 5px;
+    color: #eb1f28;
+    
+}
+/* Texto */
+.contenido p {
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+/*Esta es la seccion para las tarjetas con efecto overlay*/
+.multimedia {
+    flex: 1;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;     
+    padding: 20px;
+
+}
+
+.multimedia h1 {
+    background-color: #000000;
+    color: #eb1f28;
+    font-size: 4.5rem;
+    margin: 50px;
+    transition: all .9s ease;
+}
+
+.multimedia h1:hover {
+    transform: scale(1.1);
+    padding-top: 5px;
+    color: #ffffff;
+    
+}
+
+/* CONTENEDOR DE TARJETAS */
+div.container {
+    display: flex;    
+    gap: 30px;                 
+    flex-wrap: wrap;           
+    justify-content: center;    
+}
+
+/* TARJETAS con el efecto overlay */
+.tarjeta {
+    position: relative;
+    width: 500px;
+    height: 600px;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 6px 6px 12px #0000004d;
+    transition: transform 0.3s ease;
+}
+
+/* HOVER TARJETA */
+.tarjeta:hover {
+    transform: scale(1.05);
+}
+
+/* IMAGEN */
+.tarjeta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    background-color: #000000;
+    transition: transform 0.5s ease;
+}
+
+/* ZOOM IMAGEN */
+.tarjeta:hover img {
+    transform: scale(1.05);
+}
+
+.tarjeta h2 {
+    color: #eb1f28;
+    font-size: 2.5rem;
+}
+
+.tarjeta p {
+    padding: 20px;
+    font-size: 22px;
+}
+
+/* OVERLAY */
+.overlay-2 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(100%);
+    transition: transform 0.5s ease;
+    text-align: center;
+}
+
+/* APARECE OVERLAY */
+.tarjeta:hover .overlay-2 {
+    transform: translateY(0);
+}
+
+/*Aquí empieza el footer*/
+.container2 {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer {
+    background-color: #000000;
+    padding: 80px 0;
+    margin-top: 50px;
+}
+
+.footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-links {
+    width: 25%;
+    padding: 0 0;
+}
+
+.footer-links h4 {
+    font-size: 30px;
+    color: #FFFFFF;
+    margin-bottom: 25px;
+    font-weight: 300;
+    border-bottom: 2px solid #eb1f28;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.footer-links ul li a {
+    font-size: 17px;
+    color: #FFFFFF;
+    display: block;
+    margin-bottom: 10px;
+    transition: all .3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #FFFFFF;
+    padding-left: 6px;
+}
+
+.social-link a {
+    display: inline-block;
+    min-height: 40px;
+    width: 40px;
+    background-color: #888888;
+    margin: 1px 1px;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    color: #FFFFFF;
+    transition: all .5s ease;
+}
+
+.social-link a:hover {
+    background-color: #eb1f28;
+}
+
+@media(max-width:991px) {
+    .footer-row {
+        text-align: center;
+    }
+
+    .footer-links {
+        width: 100%;
+        margin-bottom: 30px;
+
+    }
+}
+
